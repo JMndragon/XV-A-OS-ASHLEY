@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Invitación XV Años</title>
+
+  <!-- Icono pestaña -->
+  <link rel="icon" type="image/png" href="imgsilueta.jpg">
+
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Cinzel:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container">
+  <div class="book" id="book">
+
+    <!-- ─────── PORTADA ─────── -->
+    <div class="cover" onclick="openBook()">
+
+      <div class="spine"></div>
+
+      <div class="paper-layer layer-back"></div>
+      <div class="paper-layer layer-middle"></div>
+      <div class="paper-layer layer-front"></div>
+
+      <img src="imgfloral.png" class="floral-decoration" alt="Decoración floral">
+
+      <div class="border">
+        <div class="ornament"></div>
+
+        <div class="medallion">
+          <div class="silhouette"></div>
+        </div>
+
+        <h1 class="headline"><span class="dropcap">M</span>IS XV AÑOS</h1>
+        <h2 class="subhead">ASHLEY</h2>
+
+        <p class="issue">Edición Especial · MMXXVI</p>
+        <hr>
+        <p class="tagline">UNA CELEBRACIÓN A OTRO NIVEL</p>
+      </div>
+
+    </div>
+
+    <!-- ─────── PÁGINAS INTERNAS (HOJAS EN BLANCO) ─────── -->
+    <div class="pages">
+
+      <!-- HOJA IZQUIERDA -->
+      <div class="page left">
+        <div class="border sheet-border">
+          <!-- HOJA COMPLETAMENTE EN BLANCO -->
+        </div>
+      </div>
+
+      <!-- HOJA DERECHA -->
+      <div class="page right">
+        <div class="border sheet-border">
+          <!-- HOJA COMPLETAMENTE EN BLANCO -->
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</div>
+
+<!-- Música -->
+<audio id="bgMusic" preload="auto">
+  <source src="audio.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>
